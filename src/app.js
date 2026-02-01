@@ -83,3 +83,4 @@ if (require.main === module) {
 }
 
 // HOOKS: No incluir file pre-commit en el código fuente
+//HOOKS: Fin de la exclusión
